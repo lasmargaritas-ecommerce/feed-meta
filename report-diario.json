@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T05:35:39.155Z",
-  "products": 2693,
-  "skus_total": 5590,
-  "skus_in_feed": 5590,
-  "in_stock": 4536,
-  "out_of_stock": 1054,
-  "unlimited_stock": 2244,
+  "generated_at": "2026-12-10T09:26:28.368Z",
+  "products": 2680,
+  "skus_total": 5570,
+  "skus_in_feed": 5570,
+  "in_stock": 4525,
+  "out_of_stock": 1045,
+  "unlimited_stock": 2235,
   "excluded_no_price": 0,
   "excluded_no_image": 0,
-  "without_gtin": 5589,
-  "multi_variant_products": 258,
+  "without_gtin": 5569,
+  "multi_variant_products": 256,
   "links_not_main_domain": 0,
-  "seconds": 13
+  "seconds": 15
 }
