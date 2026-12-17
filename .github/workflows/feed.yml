@@ -31,11 +31,12 @@ jobs:
       - if: steps.deploy1.outcome == 'failure' && steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v4
       # Primera corrida de cada día guarda el reporte en el repo (mantiene activo el cron: GitHub lo apaga tras 60 días sin actividad)
-      - if: github.event.schedule && format('{0}', github.run_attempt) == '1'
+      # (también en corridas manuales) guarda reporte + snapshot de SKUs
+      - if: format('{0}', github.run_attempt) == '1'
         run: |
           LAST=$(git log -1 --format=%cs -- report-diario.json 2>/dev/null || echo none)
-          if [ "$LAST" != "$(date -u +%F)" ]; then
+          if [ "$LAST" != "$(date -u +%F)" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             git config user.name "feed-bot"; git config user.email "feed-bot@users.noreply.github.com"
-            cp public/report.json report-diario.json && git add report-diario.json
+            cp public/report.json report-diario.json && cp public/skus.csv skus.csv && git add report-diario.json skus.csv
             git commit -m "reporte diario $(date -u +%F)" && git push || true
           fi
