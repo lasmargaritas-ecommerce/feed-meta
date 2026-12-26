@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-25T02:26:11.976Z",
+  "generated_at": "2026-12-26T02:54:32.568Z",
   "products": 2801,
   "skus_total": 5721,
   "skus_in_feed": 5721,
-  "in_stock": 4654,
-  "out_of_stock": 1067,
-  "unlimited_stock": 2232,
+  "in_stock": 4648,
+  "out_of_stock": 1073,
+  "unlimited_stock": 2193,
   "excluded_no_price": 0,
   "excluded_no_image": 0,
   "without_gtin": 5718,
   "multi_variant_products": 262,
   "links_not_main_domain": 0,
-  "seconds": 13
+  "seconds": 16
 }
